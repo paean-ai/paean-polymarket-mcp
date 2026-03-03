@@ -1,0 +1,50 @@
+{
+  "name": "paean-polymarket-mcp",
+  "version": "0.1.0",
+  "description": "Polymarket prediction market MCP server — trade, monitor, and analyze prediction markets for AI agents",
+  "author": "Paean AI <dev@paean.ai>",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "paean-polymarket-mcp": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "tsc",
+    "test": "node scripts/test-mcp.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "@polymarket/clob-client": "^5.5.0",
+    "ethers": "^5.7.2",
+    "viem": "^2.23.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "polymarket",
+    "prediction-market",
+    "trading",
+    "polygon",
+    "clob",
+    "ai-agent",
+    "paean",
+    "model-context-protocol",
+    "defi"
+  ]
+}
